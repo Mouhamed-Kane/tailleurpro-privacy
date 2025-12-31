@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Suppression du compte – TailleurPro</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f7f7f7;
+      margin: 0;
+      padding: 0;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      background: #ffffff;
+      padding: 30px;
+    }
+
+    h1, h2, h3 {
+      color: #1f2937;
+    }
+
+    h1 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-size: 20px;
+      margin-top: 30px;
+    }
+
+    p, li {
+      font-size: 15px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .date {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 20px;
+    }
+
+    .lang-switch {
+      text-align: right;
+      margin-bottom: 20px;
+    }
+
+    .lang-switch button {
+      background: #dc2626;
+      color: #fff;
+      border: none;
+      padding: 6px 12px;
+      cursor: pointer;
+      margin-left: 5px;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+
+    .lang-switch button:hover {
+      background: #b91c1c;
+    }
+
+    .lang {
+      display: none;
+    }
+
+    .lang.active {
+      display: block;
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 14px;
+      color: #666;
+      text-align: center;
+    }
+  </style>
+
+  <script>
+    function switchLang(lang) {
+      document.querySelectorAll('.lang').forEach(el => el.classList.remove('active'));
+      document.getElementById(lang).classList.add('active');
+      document.documentElement.lang = lang;
+    }
+  </script>
+</head>
+
+<body>
+  <div class="container">
+
+    <div class="lang-switch">
+      <button onclick="switchLang('fr')">FR</button>
+      <button onclick="switchLang('en')">EN</button>
+    </div>
+
+    <!-- ================= FR ================= -->
+    <div id="fr" class="lang active">
+      <h1>Suppression du compte et des données – TailleurPro</h1>
+      <div class="date">Dernière mise à jour : 31/12/2025</div>
+
+      <h2>1. Droit à la suppression</h2>
+      <p>
+        Les utilisateurs de l’application <strong>TailleurPro</strong> peuvent demander
+        la suppression de leur compte et de toutes les données associées à tout moment.
+      </p>
+
+      <h2>2. Données supprimées</h2>
+      <p>La suppression du compte entraîne la suppression définitive :</p>
+      <ul>
+        <li>Du compte utilisateur (atelier)</li>
+        <li>Des données clients</li>
+        <li>Des mesures corporelles</li>
+        <li>Des commandes</li>
+        <li>Des données financières</li>
+      </ul>
+
+      <h2>3. Comment demander la suppression</h2>
+
+      <h3>Méthode 1 : Directement dans l’application</h3>
+      <p>
+        Menu → Paramètres → <strong>Supprimer mon compte</strong>
+      </p>
+
+      <h3>Méthode 2 : Par email</h3>
+      <p>
+        Envoyez votre demande à l’adresse suivante :
+      </p>
+      <p>
+        📧 <strong>mkane7501@gmail.com</strong>
+      </p>
+      <p>
+        Merci d’indiquer dans votre message :
+      </p>
+      <ul>
+        <li>Le nom de l’atelier</li>
+        <li>Le numéro de téléphone utilisé pour le compte</li>
+      </ul>
+
+      <h2>4. Délai de traitement</h2>
+      <p>
+        La suppression du compte et des données est effectuée dans un délai maximum de
+        <strong>30 jours</strong> après réception de la demande.
+      </p>
+    </div>
+
+    <!-- ================= EN ================= -->
+    <div id="en" class="lang">
+      <h1>Account and Data Deletion – TailleurPro</h1>
+      <div class="date">Last updated: 31/12/2025</div>
+
+      <h2>1. Right to deletion</h2>
+      <p>
+        Users of the <strong>TailleurPro</strong> application can request the deletion of
+        their account and all associated data at any time.
+      </p>
+
+      <h2>2. Data deleted</h2>
+      <p>Deleting an account permanently removes:</p>
+      <ul>
+        <li>User account (workshop)</li>
+        <li>Client data</li>
+        <li>Body measurements</li>
+        <li>Orders</li>
+        <li>Financial data</li>
+      </ul>
+
+      <h2>3. How to request deletion</h2>
+
+      <h3>Method 1: Directly in the application</h3>
+      <p>
+        Menu → Settings → <strong>Delete my account</strong>
+      </p>
+
+      <h3>Method 2: By email</h3>
+      <p>
+        Send your request to:
+      </p>
+      <p>
+        📧 <strong>mkane7501@gmail.com</strong>
+      </p>
+      <p>
+        Please include:
+      </p>
+      <ul>
+        <li>Workshop name</li>
+        <li>Phone number used for the account</li>
+      </ul>
+
+      <h2>4. Processing time</h2>
+      <p>
+        Account and data deletion requests are processed within a maximum of
+        <strong>30 days</strong>.
+      </p>
+    </div>
+
+    <footer>
+      © 2025 TailleurPro – All rights reserved
+    </footer>
+
+  </div>
+</body>
+</html>
