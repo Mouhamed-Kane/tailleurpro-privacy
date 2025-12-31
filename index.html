@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Politique de confidentialité - TailleurPro</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f7f7f7;
+      margin: 0;
+      padding: 0;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      background: #ffffff;
+      padding: 30px;
+    }
+
+    h1, h2 {
+      color: #1f2937;
+    }
+
+    h1 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-size: 20px;
+      margin-top: 30px;
+    }
+
+    p, li {
+      font-size: 15px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .date {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 20px;
+    }
+
+    .lang-switch {
+      text-align: right;
+      margin-bottom: 20px;
+    }
+
+    .lang-switch button {
+      background: #2563eb;
+      color: #fff;
+      border: none;
+      padding: 6px 12px;
+      cursor: pointer;
+      margin-left: 5px;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+
+    .lang-switch button:hover {
+      background: #1d4ed8;
+    }
+
+    .lang {
+      display: none;
+    }
+
+    .lang.active {
+      display: block;
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 14px;
+      color: #666;
+      text-align: center;
+    }
+  </style>
+
+  <script>
+    function switchLang(lang) {
+      document.querySelectorAll('.lang').forEach(el => el.classList.remove('active'));
+      document.getElementById(lang).classList.add('active');
+      document.documentElement.lang = lang;
+    }
+  </script>
+</head>
+
+<body>
+  <div class="container">
+
+    <div class="lang-switch">
+      <button onclick="switchLang('fr')">FR</button>
+      <button onclick="switchLang('en')">EN</button>
+    </div>
+
+    <!-- ================= FR ================= -->
+    <div id="fr" class="lang active">
+      <h1>Politique de confidentialité – TailleurPro</h1>
+      <div class="date">Dernière mise à jour : 31/12/2025</div>
+
+      <h2>1. Introduction</h2>
+      <p>
+        L’application <strong>TailleurPro</strong> respecte la vie privée de ses utilisateurs
+        et s’engage à protéger les données personnelles collectées et traitées dans le cadre
+        de son utilisation.
+      </p>
+
+      <h2>2. Informations collectées</h2>
+
+      <h3>2.1 Informations du compte utilisateur</h3>
+      <ul>
+        <li>Nom de l’atelier</li>
+        <li>Nom du propriétaire</li>
+        <li>Numéro de téléphone</li>
+        <li>Mot de passe (stocké de manière sécurisée)</li>
+      </ul>
+
+      <h3>2.2 Données des clients</h3>
+      <ul>
+        <li>Nom</li>
+        <li>Numéro de téléphone</li>
+        <li>Genre</li>
+        <li>Mesures corporelles</li>
+      </ul>
+
+      <h3>2.3 Données financières</h3>
+      <ul>
+        <li>Commandes</li>
+        <li>Paiements (suivi interne uniquement)</li>
+        <li>Dépenses</li>
+        <li>Bénéfices et statistiques</li>
+      </ul>
+
+      <h2>3. Stockage et sécurité</h2>
+      <p>
+        Les données sont stockées localement sur l’appareil de l’utilisateur et synchronisées
+        sur un serveur cloud sécurisé.
+      </p>
+
+      <h2>4. Utilisation des données</h2>
+      <p>
+        Les données sont utilisées uniquement pour fournir les fonctionnalités de l’application.
+        Aucune donnée n’est vendue, louée ou partagée avec des tiers.
+      </p>
+
+      <h2>5. Permissions</h2>
+      <p>
+        TailleurPro ne demande aucune permission sensible inutile.
+      </p>
+
+      <h2>6. Outils tiers</h2>
+      <p>
+        L’application n’utilise actuellement aucun service d’analytics, publicité ou outil tiers.
+      </p>
+
+      <h2>7. Droits des utilisateurs</h2>
+      <ul>
+        <li>Supprimer leurs données</li>
+        <li>Supprimer leur compte directement depuis l’application</li>
+      </ul>
+
+      <h2>8. Public concerné</h2>
+      <p>
+        L’application est destinée exclusivement aux adultes.
+      </p>
+
+      <h2>9. Contact</h2>
+      <p>
+        Email : <strong>mkane7501@gmail.com</strong>
+      </p>
+    </div>
+
+    <!-- ================= EN ================= -->
+    <div id="en" class="lang">
+      <h1>Privacy Policy – TailleurPro</h1>
+      <div class="date">Last updated: 31/12/2025</div>
+
+      <h2>1. Introduction</h2>
+      <p>
+        <strong>TailleurPro</strong> respects users’ privacy and is committed to protecting
+        personal data collected through the application.
+      </p>
+
+      <h2>2. Information Collected</h2>
+
+      <h3>2.1 User Account Information</h3>
+      <ul>
+        <li>Workshop name</li>
+        <li>Owner name</li>
+        <li>Phone number</li>
+        <li>Password (securely stored)</li>
+      </ul>
+
+      <h3>2.2 Client Data</h3>
+      <ul>
+        <li>Name</li>
+        <li>Phone number</li>
+        <li>Gender</li>
+        <li>Body measurements</li>
+      </ul>
+
+      <h3>2.3 Financial Data</h3>
+      <ul>
+        <li>Orders</li>
+        <li>Payments (internal tracking only)</li>
+        <li>Expenses</li>
+        <li>Profit and statistics</li>
+      </ul>
+
+      <h2>3. Data Storage and Security</h2>
+      <p>
+        Data is stored locally on the device and synchronized with a secure cloud server.
+      </p>
+
+      <h2>4. Data Usage</h2>
+      <p>
+        Data is used only to provide application features. No data is sold or shared with third parties.
+      </p>
+
+      <h2>5. Permissions</h2>
+      <p>
+        TailleurPro does not request unnecessary sensitive permissions.
+      </p>
+
+      <h2>6. Third-Party Services</h2>
+      <p>
+        The application currently does not use analytics, ads, or third-party tracking services.
+      </p>
+
+      <h2>7. User Rights</h2>
+      <ul>
+        <li>Delete their data</li>
+        <li>Delete their account directly from the app</li>
+      </ul>
+
+      <h2>8. Target Audience</h2>
+      <p>
+        The application is intended for adults only.
+      </p>
+
+      <h2>9. Contact</h2>
+      <p>
+        Email: <strong>mkane7501@gmail.com</strong>
+      </p>
+    </div>
+
+    <footer>
+      © 2025 TailleurPro – All rights reserved
+    </footer>
+
+  </div>
+</body>
+</html>
